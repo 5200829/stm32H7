@@ -1,0 +1,20 @@
+tim_adc_test/controllerfunctions.o: \
+  G:\keil541\packs\ARM\CMSIS-DSP\1.16.2\Source\ControllerFunctions\ControllerFunctions.c \
+  G:\keil541\packs\ARM\CMSIS-DSP\1.16.2\Source\ControllerFunctions\arm_pid_init_f32.c \
+  G:\keil541\packs\ARM\CMSIS-DSP\1.16.2\Include\dsp\controller_functions.h \
+  G:\keil541\packs\ARM\CMSIS-DSP\1.16.2\Include\arm_math_types.h \
+  ..\Drivers\CMSIS\Include\cmsis_compiler.h \
+  ..\Drivers\CMSIS\Include\cmsis_armclang.h \
+  G:\keil541\packs\ARM\CMSIS-DSP\1.16.2\Include\arm_math_memory.h \
+  G:\keil541\packs\ARM\CMSIS-DSP\1.16.2\Include\dsp\none.h \
+  G:\keil541\packs\ARM\CMSIS-DSP\1.16.2\Include\dsp\utils.h \
+  G:\keil541\packs\ARM\CMSIS-DSP\1.16.2\Source\ControllerFunctions\arm_pid_init_q15.c \
+  G:\keil541\packs\ARM\CMSIS-DSP\1.16.2\Source\ControllerFunctions\arm_pid_init_q31.c \
+  G:\keil541\packs\ARM\CMSIS-DSP\1.16.2\Source\ControllerFunctions\arm_pid_reset_f32.c \
+  G:\keil541\packs\ARM\CMSIS-DSP\1.16.2\Source\ControllerFunctions\arm_pid_reset_q15.c \
+  G:\keil541\packs\ARM\CMSIS-DSP\1.16.2\Source\ControllerFunctions\arm_pid_reset_q31.c \
+  G:\keil541\packs\ARM\CMSIS-DSP\1.16.2\Source\ControllerFunctions\arm_sin_cos_f32.c \
+  G:\keil541\packs\ARM\CMSIS-DSP\1.16.2\Include\arm_common_tables.h \
+  G:\keil541\packs\ARM\CMSIS-DSP\1.16.2\Include\dsp\fast_math_functions.h \
+  G:\keil541\packs\ARM\CMSIS-DSP\1.16.2\Include\dsp\basic_math_functions.h \
+  G:\keil541\packs\ARM\CMSIS-DSP\1.16.2\Source\ControllerFunctions\arm_sin_cos_q31.c
